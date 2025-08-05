@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Poppins&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-500: #8B9862;
+  --color-brand-400: #A3B875;
+  --color-brand-300: #E1EBD0;
+}
+
+* {
+  font-family: Outfit;
+}
+
+.active {
+  background: #A3B875;
+}
+
+.active p {
+  color: white;
+}
+
+.active .icon {
+  color: white;
+}
